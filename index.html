@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site na Vercel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Site no ar! 🚀</h1>
+    <p>Este projeto está hospedado gratuitamente na Vercel.</p>
+    <button id="btn">Clique para testar</button>
+    <p id="mensagem"></p>
+  </main>
+
+  <script>
+    document.getElementById('btn').addEventListener('click', () => {
+      document.getElementById('mensagem').textContent = 'JavaScript funcionando perfeitamente!';
+    });
+  </script>
+</body>
+</html>
